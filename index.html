@@ -1,5 +1,6 @@
+
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" prefix="og: https://ogp.me/ns#">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,11 +11,17 @@
   <meta name="description" content="Ouça milhares de rádios online ao vivo, gratuitas e em alta qualidade na Rádio Jobs.">
   <meta name="theme-color" content="#0d6efd">
 
-  <!-- Favicon (ícone que aparece na aba do navegador) -->
+  <!-- Favicon e imagem padrão para navegadores e apps antigos -->
   <link rel="icon" type="image/png" href="https://radiojobs.com.br/icone.png">
   <link rel="apple-touch-icon" href="https://radiojobs.com.br/icone.png">
+  <link rel="image_src" href="https://radiojobs.com.br/icone.png">
 
-  <!-- Open Graph (Faz a logo e o título aparecerem no WhatsApp, Facebook, Instagram, etc.) -->
+  <!-- Schema.org / Google / WhatsApp Fallback -->
+  <meta itemprop="name" content="Rádio Jobs — Ouça milhares de rádios online">
+  <meta itemprop="description" content="Sintonize milhares de estações de rádio ao vivo de todo o mundo, direto do seu celular ou computador.">
+  <meta itemprop="image" content="https://radiojobs.com.br/icone.png">
+
+  <!-- Open Graph (WhatsApp, Facebook, Instagram, LinkedIn) -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Rádio Jobs">
@@ -22,15 +29,19 @@
   <meta property="og:description" content="Sintonize milhares de estações de rádio ao vivo de todo o mundo, direto do seu celular ou computador.">
   <meta property="og:url" content="https://weltonabravanel.github.io/radiojobs2030/">
   <meta property="og:image" content="https://radiojobs.com.br/icone.png">
+  <meta property="og:image:secure_url" content="https://radiojobs.com.br/icone.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo e capa da Rádio Jobs — Ouça milhares de rádios online">
 
   <!-- Twitter / X Cards -->
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://weltonabravanel.github.io/radiojobs2030/">
   <meta name="twitter:title" content="Rádio Jobs — Ouça milhares de rádios online">
   <meta name="twitter:description" content="Ouça milhares de rádios online ao vivo na Rádio Jobs.">
   <meta name="twitter:image" content="https://radiojobs.com.br/icone.png">
+  <meta name="twitter:image:alt" content="Logo e capa da Rádio Jobs">
 
   <!-- Google Analytics / Tag Manager -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-H8CF3PSX8V"></script>
@@ -86,12 +97,6 @@
 
 </body>
 </html>
-
-
-
-
-
-
 
 
 
